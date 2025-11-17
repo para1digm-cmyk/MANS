@@ -1,0 +1,14 @@
+{
+  "display_name": "MANS Framework Importer",
+  "version": "1.0.0",
+  "author": "MANS Framework",
+  "description": "Import MANS Framework configurations into SillyTavern, including group chat setup, agent creation, tag reconciliation, and lorebook import.",
+  "homepage": "https://github.com/YOUR_USERNAME/mans-importer",
+  "icon": "",
+  "tags": ["import", "mans", "multi-agent", "lorebook"],
+  "scripts": [
+    "index.js"
+  ],
+  "styles": []
+}
+
